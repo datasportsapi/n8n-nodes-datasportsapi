@@ -15,7 +15,8 @@ export class DataSportsApiApi implements ICredentialType {
 
 	icon: Icon = { light: 'file:../nodes/DataSportsApi/datasportsapi.svg', dark: 'file:../nodes/DataSportsApi/datasportsapi.svg' };
 
-	documentationUrl = `${SITE.url}/docs/`;
+	// ?ref=n8n: the site records where a sign-up came from (admin → Kullanıcılar → Kayıt kaynakları).
+	documentationUrl = `${SITE.url}/docs/?ref=n8n`;
 
 	properties: INodeProperties[] = [
 		{
@@ -25,7 +26,7 @@ export class DataSportsApiApi implements ICredentialType {
 			typeOptions: { password: true },
 			default: '',
 			required: true,
-			description: `A secret key from your dashboard; it begins with ${SITE.keyPrefix}`,
+			description: `A secret key from your dashboard; it begins with ${SITE.keyPrefix}. No account yet? <a href="${SITE.url}/signup/?ref=n8n" target="_blank">Sign up</a> for a 3-day trial.`,
 		},
 		{
 			displayName: 'Webhook Signing Secret',

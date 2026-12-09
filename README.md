@@ -1,6 +1,6 @@
 # n8n-nodes-datasportsapi
 
-Two [n8n](https://n8n.io/) nodes for [DataSportsAPI](https://datasportsapi.com/),
+Two [n8n](https://n8n.io/) nodes for [DataSportsAPI](https://datasportsapi.com/?ref=n8n),
 the sports data API with one JSON shape for 25 sports:
 
 - **DataSportsAPI**: reads the API. Pick a resource (Fixtures, Teams, Players,
@@ -18,7 +18,7 @@ In n8n, open **Settings → Community nodes → Install**, enter
 
 ## Credentials
 
-1. Sign up at [datasportsapi.com](https://datasportsapi.com/signup/). Every plan
+1. Sign up at [datasportsapi.com](https://datasportsapi.com/signup/?ref=n8n). Every plan
    starts with a 3-day free trial (500 requests a day, no card).
 2. Copy a secret API key from your dashboard (it begins with `sk_live_`).
 3. In n8n, add a **DataSportsAPI API** credential and paste the key. n8n checks
@@ -28,7 +28,7 @@ The **Webhook Signing Secret** field is only for the trigger (below).
 
 ## The action node
 
-- **Resource** follows the groups of the [API docs](https://datasportsapi.com/docs/);
+- **Resource** follows the groups of the [API docs](https://datasportsapi.com/docs/?ref=n8n);
   **Operation** is one endpoint. Ids in the path (a fixture, a team, a league)
   and required filters (a date, a season) are fields of their own; every optional
   filter is under **Additional Fields**.
@@ -77,10 +77,10 @@ Each item is the event as sent:
 
 ## Links
 
-- Docs: https://datasportsapi.com/docs/
-- Webhooks: https://datasportsapi.com/docs/webhooks/
-- Plans: https://datasportsapi.com/pricing/
-- Support: https://datasportsapi.com/contact/
+- Docs: https://datasportsapi.com/docs/?ref=n8n
+- Webhooks: https://datasportsapi.com/docs/webhooks/?ref=n8n
+- Plans: https://datasportsapi.com/pricing/?ref=n8n
+- Support: https://datasportsapi.com/contact/?ref=n8n
 
 ## License
 
