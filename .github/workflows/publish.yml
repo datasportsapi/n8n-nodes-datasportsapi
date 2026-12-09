@@ -1,0 +1,37 @@
+# Publishes the package to npm when a version tag (v0.1.0, …) is pushed, or by hand
+# from the Actions tab. No token: npm trusts this workflow (Trusted Publishing,
+# package n8n-nodes-datasportsapi → Settings → Trusted publisher: GitHub Actions,
+# datasportsapi/n8n-nodes-datasportsapi, workflow publish.yml, environment npm).
+# --provenance is what n8n's verification of community nodes asks for.
+name: Publish to npm
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      - name: No secrets in the package
+        run: node scan-secrets.mjs .
+      - name: Version matches the tag
+        run: test "v$(node -p 'require("./package.json").version')" = "${GITHUB_REF_NAME}" || test "${GITHUB_EVENT_NAME}" = workflow_dispatch
+      - name: npm with trusted publishing (11.5.1 or later)
+        run: npm install -g npm@latest
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - run: npm run lint
+      - run: npm test
+      - name: Publish
+        run: npm publish --access public --provenance
