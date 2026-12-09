@@ -34,4 +34,7 @@ jobs:
       - run: npm run lint
       - run: npm test
       - name: Publish
+        # n8n's prepublishOnly (n8n-node prerelease) stops a publish without RELEASE_MODE.
+        env:
+          RELEASE_MODE: "true"
         run: npm publish --access public --provenance
