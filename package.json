@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-datasportsapi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for DataSportsAPI: live scores, fixtures, standings, teams, players and odds for 25 sports, plus a webhook trigger for live match events",
   "keywords": [
     "n8n-community-node-package",
