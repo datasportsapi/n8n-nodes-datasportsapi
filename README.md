@@ -19,7 +19,7 @@ In n8n, open **Settings → Community nodes → Install**, enter
 ## Credentials
 
 1. Sign up at [datasportsapi.com](https://datasportsapi.com/signup/?ref=n8n). Every plan
-   starts with a 3-day free trial (500 requests a day, no card).
+   starts with a 3-day free trial (100 requests in total, no card).
 2. Copy a secret API key from your dashboard (it begins with `sk_live_`).
 3. In n8n, add a **DataSportsAPI API** credential and paste the key. n8n checks
    it with one request to the sports list.
