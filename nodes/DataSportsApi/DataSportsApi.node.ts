@@ -12,7 +12,7 @@ export class DataSportsApi implements INodeType {
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
-		description: 'Live scores, fixtures, standings, teams, players and odds for 25 sports',
+		description: 'Live scores, fixtures, standings, teams, players and odds for 26 sports',
 		defaults: { name: SITE.name },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],

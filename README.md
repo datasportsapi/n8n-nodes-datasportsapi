@@ -1,7 +1,7 @@
 # n8n-nodes-datasportsapi
 
 Two [n8n](https://n8n.io/) nodes for [DataSportsAPI](https://datasportsapi.com/?ref=n8n),
-the sports data API with one JSON shape for 25 sports:
+the sports data API with one JSON shape for 26 sports:
 
 - **DataSportsAPI**: reads the API. Pick a resource (Fixtures, Teams, Players,
   Leagues, Live Scores, Odds and the rest) and an operation, and the node returns
